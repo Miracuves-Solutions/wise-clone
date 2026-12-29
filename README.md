@@ -1,31 +1,50 @@
-# Multi-Currency Creator Cross-Border Settlement Engine Architecture & Institutional Blueprint
+# Wise Clone by Miracuves
 
-Sovereign enterprise implementation and white-label reference architecture for **Multi-Currency Creator Cross-Border Settlement Engine**.
+Launch an international money transfer app with our white-label Wise clone: multi-currency ledgers, FX.
+
+**[See the live demo](https://miracuves.com/wise-clone/#demo)** · **[Solution page](https://miracuves.com/wise-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
+
+## Main features
+
+- Multi-Currency Balances
+- Global Transfers & Recipient Management
+- Payment Links, Requests & Split Bills
+- Cards & Spending Controls
+- Freelancer Invoicing & Client Management
+- Business Workspace, Payroll & Bulk Payouts
+- Analytics, Reports & Activity Tracking
+- KYC, AML & Fraud Controls
+- Admin Controls & Platform Configuration
+- APIs, Webhooks & Integration Infrastructure
+- Crypto, L2 & Advanced Financial Rails
+- Security, Identity & Access Management
+
+## Price
+
+| Edition | One-time price (USD) |
+|---|---|
+| Web app | $5,199 |
+| Web app with Android and iOS apps | $12,999 |
+
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/wise-clone/#pricing) always shows the current price.
+
+## What is included
+
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
+
+The full list is in [what's included](https://miracuves.com/wise-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/wise-clone/#faq).
+
+## About this repository
+
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
+
+## About Miracuves
+
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-## 🏛️ System Overview & Architectural Mandate
-
-Modern high-concurrency digital platforms require sovereign infrastructure that eliminates 30% App Store fees and 20% marketplace take-rates:
-
-- **100% Full Source Code Ownership:** Native iOS, Android, and Web applications deployed to your own private AWS/GCP cloud.
-- **Direct Merchant Routing:** Stripe Connect, Adyen, and crypto payment gateways routing funds directly to platform operators.
-- **High-Throughput Transcoding:** Hardware-accelerated HLS/DASH pipelines with edge CDN caching.
-
----
-
-### Database Schema Initializer (PostgreSQL 16)
-
-```sql
-CREATE TABLE sovereign_platform_ledger (
-    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-    account_id UUID NOT NULL,
-    gross_amount NUMERIC(12,2) NOT NULL,
-    platform_take_rate NUMERIC(4,2) DEFAULT 0.00,
-    settlement_status VARCHAR(20) DEFAULT 'settled',
-    created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
-);
-```
-
----
-*Maintained by Miracuves Enterprise Solutions &bull; Verified via automated HTTP 200 telemetry*
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
